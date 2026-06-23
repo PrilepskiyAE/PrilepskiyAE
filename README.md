@@ -5,7 +5,6 @@ Specialist in robust mobile apps (Jetpack Compose, MVI) and backend services (Kt
 
 ✨ Currently building:  
 - Multiplatform dreams with **KMM**  
-- Voice-powered UX via **Yandex Alice**  
 - Scalable microservices with **Spring & Ktor**  
 - Resilient pipelines using **Docker, Nginx, Ansible**  
 - Always-on monitoring with **Zabbix & Selenoid**
