@@ -1,21 +1,24 @@
-### 👩‍💻 Java/Kotlin Developer
+### 👩‍💻 Java / Kotlin Developer
 
-Transforming caffeine and chaos into clean architecture, one coroutine at a time.  
-Specialist in robust mobile apps (Jetpack Compose, MVI) and backend services (Ktor, Spring), glued together with Docker, CI/CD, and a pinch of SysAdmin voodoo.
+Transforming caffeine and chaos into clean, scalable software — one coroutine at a time.
 
-✨ Currently building:  
-- Multiplatform dreams with **KMM**  
-- Scalable microservices with **Spring & Ktor**  
-- Resilient pipelines using **Docker, Nginx, Ansible**  
-- Always-on monitoring with **Zabbix & Selenoid**
+I build robust mobile apps with **Jetpack Compose** and **MVI**, and backend services with **Ktor** and **Spring Boot**, connected by **Docker**, **CI/CD**, and a bit of SysAdmin magic.
 
-🔧 Stack:  
-**Mobile:** Kotlin, Jetpack Compose, Coroutines, Flow, Room, Retrofit  
+### ✨ Currently building
+- Multiplatform solutions with **KMM**
+- Scalable microservices with **Spring** and **Ktor**
+- Reliable delivery pipelines with **Docker**, **Nginx**, and **Ansible**
+- Always-on monitoring with **Zabbix**
+
+### 🔧 Tech Stack
+
+**Mobile:** Jetpack Compose, Coroutines, Flow, Room, Retrofit  
 **Backend:** Ktor, Spring Boot, REST, JWT  
-**Architecture:** MVVM, MVI, Clean, Microservices  
+**Architecture:** MVVM, MVI, Clean Architecture, Microservices  
 **DI:** Hilt, Koin, Dagger2  
-**Testing:** Mockk, Espresso, Selenide, REST Assured, Allure  
+**Testing:** Mockk, Espresso, Selenide, REST Assured, Allure Report  
 **Infra:** Linux, Docker, Docker Compose, Nginx, Ansible, Zabbix, CI/CD  
-**Data:** PostgreSQL, MongoDB
- 
-🦄 Believes in well-tested code, 0-downtime deploys, and dark mode supremacy.
+**Data:** PostgreSQL, MongoDB  
+
+### 🦄 I believe in
+Well-tested code, zero-downtime deployments, and dark mode supremacy.
