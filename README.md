@@ -1,4 +1,4 @@
-### 👩‍💻 Java/Kotlin Alchemist
+### 👩‍💻 Java/Kotlin Developer
 
 Transforming caffeine and chaos into clean architecture, one coroutine at a time.  
 Specialist in robust mobile apps (Jetpack Compose, MVI) and backend services (Ktor, Spring), glued together with Docker, CI/CD, and a pinch of SysAdmin voodoo.
