@@ -1,16 +1,23 @@
-## Hi there 👋
+### 👩‍💻 Java/Kotlin Alchemist
 
-<!--
-**PrilepskiyAE/PrilepskiyAE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Transforming caffeine and chaos into clean architecture, one coroutine at a time.  
+Specialist in robust mobile apps (Jetpack Compose, MVI) and backend services (Ktor, Spring), glued together with Docker, CI/CD, and a pinch of SysAdmin voodoo.
 
-Here are some ideas to get you started:
+✨ Currently building:  
+- Multiplatform dreams with **KMM**  
+- Voice-powered UX via **Yandex Alice**  
+- Scalable microservices with **Spring & Ktor**  
+- Resilient pipelines using **Docker, Nginx, Ansible**  
+- Always-on monitoring with **Zabbix & Selenoid**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔧 Stack:  
+**Mobile:** Kotlin, Jetpack Compose, Coroutines, Flow, Room, Retrofit  
+**Backend:** Ktor, Spring Boot, REST, JWT  
+**Architecture:** MVVM, MVI, Clean, Microservices  
+**DI:** Hilt, Koin, Dagger2  
+**Testing:** Mockk, Espresso, Selenide, REST Assured, Allure  
+**Infra:** Linux, Docker, Docker Compose, Nginx, Ansible, Zabbix, CI/CD  
+**Data:** PostgreSQL, MongoDB
+
+🌍 Fluent in English and *nix shells.  
+🦄 Believes in well-tested code, 0-downtime deploys, and dark mode supremacy.
