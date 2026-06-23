@@ -18,6 +18,5 @@ Specialist in robust mobile apps (Jetpack Compose, MVI) and backend services (Kt
 **Testing:** Mockk, Espresso, Selenide, REST Assured, Allure  
 **Infra:** Linux, Docker, Docker Compose, Nginx, Ansible, Zabbix, CI/CD  
 **Data:** PostgreSQL, MongoDB
-
-🌍 Fluent in English and *nix shells.  
+ 
 🦄 Believes in well-tested code, 0-downtime deploys, and dark mode supremacy.
