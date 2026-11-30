@@ -1,24 +1,34 @@
-### 👩‍💻 Java / Kotlin Developer
+# Alex Prilepskiy
+### Unity & Software Engineer | Client & Backend Solutions
 
-Transforming caffeine and chaos into clean, scalable software — one coroutine at a time.
+Software Engineer with a strong foundation in system architecture, mobile development, and backend engineering, currently specializing in Unity (C#) development. Experienced in designing decoupled, testable systems, profiling runtime performance, and building distributed infrastructure for real-time applications.
 
-I build robust mobile apps with **Jetpack Compose** and **MVI**, and backend services with **Ktor** and **Spring Boot**, connected by **Docker**, **CI/CD**, and a bit of SysAdmin magic.
+I focus on combining rigorous software engineering practices — clean code, deterministic state management, and memory efficiency — with immersive gameplay mechanics and robust netcode.
 
-### ✨ Currently building
-- Multiplatform solutions with **KMM**
-- Scalable microservices with **Spring** and **Ktor**
-- Reliable delivery pipelines with **Docker**, **Nginx**, and **Ansible**
-- Always-on monitoring with **Zabbix**
+---
 
-### 🔧 Tech Stack
+### 🎯 Core Competencies
+- **Engine & Systems Architecture:** Clean Architecture, Dependency Injection (VContainer/Zenject), event-driven and data-oriented design.
+- **Performance & Profiling:** Garbage-collection optimization, object lifecycle management (Pooling), draw call batching, and runtime diagnostics (Unity Profiler, Memory Profiler).
+- **Multiplayer & Networking:** Authoritative server architecture, real-time sync (Netcode for GameObjects, WebSockets), and integration with backend microservices.
+- **Infrastructure & Automation:** Automated multiplatform builds (CI/CD), containerization (Docker), and test coverage (UTF, NUnit, Mockk).
 
-**Mobile:** Jetpack Compose, Coroutines, Flow, Room, Retrofit  
-**Backend:** Ktor, Spring Boot, REST, JWT  
-**Architecture:** MVVM, MVI, Clean Architecture, Microservices  
-**DI:** Hilt, Koin, Dagger2  
-**Testing:** Mockk, Espresso, Selenide, REST Assured, Allure Report  
-**Infra:** Linux, Docker, Docker Compose, Nginx, Ansible, Zabbix, CI/CD  
-**Data:** PostgreSQL, MongoDB  
+---
 
-### 🦄 I believe in
-Well-tested code, zero-downtime deployments, and dark mode supremacy.
+### 🛠️ Tech Stack
+
+- **Game Engine & Core:** Unity (2D/3D), C#, URP, Shader Graph, Cinemachine, UI Toolkit, New Input System, UniTask
+- **Architecture & Patterns:** VContainer, Zenject, State Machines (FSM), ScriptableObject Architecture, SOLID
+- **Optimization & Diagnostics:** Unity Profiler, Memory Profiler, Frame Debugger, Occlusion Culling, Batching
+- **Mobile & Multiplatform:** Android, Kotlin, Jetpack Compose, Coroutines, Flow, WebGL, PC
+- **Backend & Networking:** Ktor, Spring Boot, REST, WebSockets, Netcode for GameObjects, Photon, Mirror
+- **Data & Persistence:** PostgreSQL, MongoDB, Protocol Buffers, JSON/Binary Serialization, PlayerPrefs
+- **Quality Assurance & Testing:** Unity Test Framework (EditMode/PlayMode), NUnit, Moq, Mockk, Allure Report
+- **DevOps & Infrastructure:** Git,  Docker, Docker Compose, Nginx, Ansible, Linux
+
+---
+
+### 📌 Engineering Standards
+- Deterministic and decoupled gameplay logic separated from view and rendering components.
+- Allocation-conscious development aimed at stable frame pacing and zero runtime GC spikes.
+- Comprehensive automated testing covering domain logic, network contracts, and integrations.
