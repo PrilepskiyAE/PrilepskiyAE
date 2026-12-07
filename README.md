@@ -1,34 +1,77 @@
-# Alex Prilepskiy
-### Unity & Software Engineer | Client & Backend Solutions
+<h1 align="center">Alex Prilepskiy</h1>
+<h3 align="center">Software Engineer</h3>
 
-Software Engineer with a strong foundation in system architecture, mobile development, and backend engineering, currently specializing in Unity (C#) development. Experienced in designing decoupled, testable systems, profiling runtime performance, and building distributed infrastructure for real-time applications.
+<p align="center">
+  <img src="https://img.shields.io/badge/Unity-C%23-black?logo=unity" />
+  <img src="https://img.shields.io/badge/Android-Kotlin-3DDC84?logo=android&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-Docker-FCC624?logo=linux&logoColor=black" />
+</p>
 
-I focus on combining rigorous software engineering practices — clean code, deterministic state management, and memory efficiency — with immersive gameplay mechanics and robust netcode.
+## 👋 About
 
----
+Software Engineer with a strong foundation in system architecture, mobile development, currently specializing in **Unity (C#)**.
 
-### 🎯 Core Competencies
-- **Engine & Systems Architecture:** Clean Architecture, Dependency Injection (VContainer/Zenject), event-driven and data-oriented design.
-- **Performance & Profiling:** Garbage-collection optimization, object lifecycle management (Pooling), draw call batching, and runtime diagnostics (Unity Profiler, Memory Profiler).
-- **Multiplayer & Networking:** Authoritative server architecture, real-time sync (Netcode for GameObjects, WebSockets), and integration with backend microservices.
-- **Infrastructure & Automation:** Automated multiplatform builds (CI/CD), containerization (Docker), and test coverage (UTF, NUnit, Mockk).
+I design decoupled, testable systems, profile runtime performance and build distributed infrastructure for real-time applications.
 
----
+My focus is combining rigorous engineering practices (clean code, deterministic state management, memory efficiency) with immersive gameplay mechanics and robust netcode.
 
-### 🛠️ Tech Stack
+## 🎯 Focus Areas
 
-- **Game Engine & Core:** Unity (2D/3D), C#, URP, Shader Graph, Cinemachine, UI Toolkit, New Input System, UniTask
-- **Architecture & Patterns:** VContainer, Zenject, State Machines (FSM), ScriptableObject Architecture, SOLID
-- **Optimization & Diagnostics:** Unity Profiler, Memory Profiler, Frame Debugger, Occlusion Culling, Batching
-- **Mobile & Multiplatform:** Android, Kotlin, Jetpack Compose, Coroutines, Flow, WebGL, PC
-- **Backend & Networking:** Ktor, Spring Boot, REST, WebSockets, Netcode for GameObjects, Photon, Mirror
-- **Data & Persistence:** PostgreSQL, MongoDB, Protocol Buffers, JSON/Binary Serialization, PlayerPrefs
-- **Quality Assurance & Testing:** Unity Test Framework (EditMode/PlayMode), NUnit, Moq, Mockk, Allure Report
-- **DevOps & Infrastructure:** Git,  Docker, Docker Compose, Nginx, Ansible, Linux
+- Unity gameplay and client architecture
+- Netcode and real-time backend
+- Performance profiling and optimization
+- Mobile development (Android, Kotlin)
+- Linux, Docker and infrastructure
 
 ---
 
-### 📌 Engineering Standards
-- Deterministic and decoupled gameplay logic separated from view and rendering components.
-- Allocation-conscious development aimed at stable frame pacing and zero runtime GC spikes.
-- Comprehensive automated testing covering domain logic, network contracts, and integrations.
+## 🛠️ Tech Stack
+
+### 🎮 Game Dev (Unity, C#)
+
+| Area | Skills |
+|------|--------|
+| **C# / .NET** | OOP, SOLID, generics, LINQ, events/delegates, async/await, UniTask, coroutines |
+| **Memory** | Stack vs heap, GC, boxing, allocation control |
+| **Unity Core** | GameObject/Component, Prefabs, MonoBehaviour lifecycle, ScriptableObject, Addressables |
+| **Gameplay** | Rigidbody, Colliders, Raycast, Input System, Animator, Animation Rigging, Timeline, Cinemachine, NavMesh, state machines |
+| **UI** | uGUI, TextMeshPro, UI Toolkit, Canvas optimization |
+| **Architecture** | Component-based design, Observer, State, Object Pool, Factory, Command, Event bus, MVP/MVVM, Zenject/VContainer, Assembly Definitions |
+
+### 📱 Android (Kotlin)
+
+| Area | Skills |
+|------|--------|
+| **Language** | Kotlin, Coroutines, Flow/StateFlow/SharedFlow, Kotlin Multiplatform, Java (legacy), JVM internals |
+| **UI** | Jetpack Compose, XML/View system, RecyclerView, ConstraintLayout, custom Views |
+| **Architecture** | MVVM, MVI, Clean Architecture, UDF, multi-module |
+| **DI** | Hilt, Dagger 2, Koin |
+| **Network & Data** | Retrofit, OkHttp, kotlinx.serialization, Moshi, Room, DataStore, Paging 3, REST, WebSocket, GraphQL, gRPC |
+| **Components** | ViewModel, SavedStateHandle, Service, WorkManager, Navigation, deep links |
+| **Testing** | JUnit, MockK, Mockito, Turbine, runTest, Compose UI tests, Espresso, Robolectric |
+
+### 🐧 Linux & Infrastructure
+
+| Area | Skills |
+|------|--------|
+| **Core** | Kernel, init, boot process, filesystem hierarchy, apt/dnf |
+| **Shell** | find, grep, sed, awk, tar, rsync, Bash (`set -euo pipefail`), cron, systemd timers |
+| **Security** | Users, groups, sudo, chmod/chown, special bits, SELinux/AppArmor |
+| **Processes** | ps, htop, systemd, journalctl, cgroups, namespaces |
+| **Storage** | ext4, XFS, LVM, RAID, fstab |
+| **Services** | Nginx, PostgreSQL, TLS, Let's Encrypt |
+| **Containers** | Docker (multi-stage, Compose, volumes, networks, non-root, image scanning), Kubernetes basics |
+| **DevOps** | Git, Ansible |
+| **Monitoring** | Zabbix, Grafana, ELK, strace, lsof, dmesg |
+
+---
+
+## 📌 Engineering Standards
+
+- **Deterministic gameplay logic**, decoupled from view and rendering.
+- **Allocation-conscious code** for stable frame pacing and no runtime GC spikes.
+- **Automated testing** of domain logic, network contracts and integrations.
+
+## 📫 Contact
+
+- Email: Woolf7754286@yandex.ru
