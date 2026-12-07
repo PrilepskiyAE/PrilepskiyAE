@@ -35,7 +35,7 @@ My focus is combining rigorous engineering practices (clean code, deterministic 
 | **Gameplay** | Rigidbody, Colliders, Raycast, Input System, Animator, Animation Rigging, Timeline, Cinemachine, NavMesh, state machines |
 | **UI** | uGUI, TextMeshPro, UI Toolkit, Canvas optimization |
 | **DI** |Zenject, VContainer|
-| **Architecture** | Component-based design, Observer, State, Object Pool, Factory, Command, Event bus, MVP/MVVM, Assembly Definitions |
+| **Architecture** | Component-based design, Observer, State, Object Pool, Factory, Command |
 
 ### 📱 Android (Kotlin)
 
@@ -54,14 +54,11 @@ My focus is combining rigorous engineering practices (clean code, deterministic 
 | Area | Skills |
 |------|--------|
 | **Core** | Kernel, init, boot process, filesystem hierarchy, apt/dnf |
-| **Shell** | find, grep, sed, awk, tar, rsync, Bash (`set -euo pipefail`), cron, systemd timers |
-| **Security** | Users, groups, sudo, chmod/chown, special bits, SELinux/AppArmor |
+| **Shell** | find, grep, sed, awk, tar, rsync, Bash, cron, systemd timers |
+| **Security** | Users, groups, sudo, chmod/chown |
 | **Processes** | ps, htop, systemd, journalctl, cgroups, namespaces |
 | **Storage** | ext4, XFS, LVM, RAID, fstab |
-| **Services** | Nginx, PostgreSQL, TLS, Let's Encrypt |
-| **Containers** | Docker (multi-stage, Compose, volumes, networks, non-root, image scanning), Kubernetes basics |
-| **DevOps** | Git, Ansible |
-| **Monitoring** | Zabbix, Grafana, ELK, strace, lsof, dmesg |
+| **Services** | Nginx, PostgreSQL, MySQL, TLS, Let's Encrypt, Docker/Docker-Compose, Git, DHCP, DNS, SQUID, Zabbix, Grafana, ELK |
 
 ---
 
