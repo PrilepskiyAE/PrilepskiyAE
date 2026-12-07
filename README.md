@@ -18,7 +18,6 @@ My focus is combining rigorous engineering practices (clean code, deterministic 
 ## 🎯 Focus Areas
 
 - Unity gameplay and client architecture
-- Netcode and real-time backend
 - Performance profiling and optimization
 - Mobile development (Android, Kotlin)
 - Linux, Docker and infrastructure
