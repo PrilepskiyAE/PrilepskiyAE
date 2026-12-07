@@ -1,5 +1,4 @@
-<h1 align="center">Alex Prilepskiy</h1>
-<h3 align="center">Software Engineer</h3>
+<h1 align="center">Prilepskiy Alex | Software Engineer</h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Unity-C%23-black?logo=unity" />
@@ -35,7 +34,8 @@ My focus is combining rigorous engineering practices (clean code, deterministic 
 | **Unity Core** | GameObject/Component, Prefabs, MonoBehaviour lifecycle, ScriptableObject, Addressables |
 | **Gameplay** | Rigidbody, Colliders, Raycast, Input System, Animator, Animation Rigging, Timeline, Cinemachine, NavMesh, state machines |
 | **UI** | uGUI, TextMeshPro, UI Toolkit, Canvas optimization |
-| **Architecture** | Component-based design, Observer, State, Object Pool, Factory, Command, Event bus, MVP/MVVM, Zenject/VContainer, Assembly Definitions |
+| **DI** |Zenject, VContainer|
+| **Architecture** | Component-based design, Observer, State, Object Pool, Factory, Command, Event bus, MVP/MVVM, Assembly Definitions |
 
 ### 📱 Android (Kotlin)
 
@@ -45,7 +45,7 @@ My focus is combining rigorous engineering practices (clean code, deterministic 
 | **UI** | Jetpack Compose, XML/View system, RecyclerView, ConstraintLayout, custom Views |
 | **Architecture** | MVVM, MVI, Clean Architecture, UDF, multi-module |
 | **DI** | Hilt, Dagger 2, Koin |
-| **Network & Data** | Retrofit, OkHttp, kotlinx.serialization, Moshi, Room, DataStore, Paging 3, REST, WebSocket, GraphQL, gRPC |
+| **Network & Data** | Retrofit, OkHttp, kotlinx.serialization, Moshi, Room, DataStore, Paging 3, REST, WebSocket |
 | **Components** | ViewModel, SavedStateHandle, Service, WorkManager, Navigation, deep links |
 | **Testing** | JUnit, MockK, Mockito, Turbine, runTest, Compose UI tests, Espresso, Robolectric |
 
