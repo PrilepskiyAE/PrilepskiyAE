@@ -47,7 +47,7 @@ My focus is combining rigorous engineering practices (clean code, deterministic 
 | **DI** | Hilt, Dagger 2, Koin |
 | **Network & Data** | Retrofit, OkHttp, kotlinx.serialization, Moshi, Room, DataStore, Paging 3, REST, WebSocket |
 | **Components** | ViewModel, SavedStateHandle, Service, WorkManager, Navigation, deep links |
-| **Testing** | JUnit, MockK, Mockito, Turbine, runTest, Compose UI tests, Espresso, Robolectric |
+| **Testing** | JUnit, MockK, Mockito, Turbine, runTest, Compose UI tests, Espresso |
 
 ### 🐧 Linux & Infrastructure
 
